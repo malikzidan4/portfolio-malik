@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malik Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================
+       NAVBAR
+  ======================== -->
+  <nav class="navbar">
+    <h2 class="logo">Portfolio Malik</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========================
+       HOME SECTION
+  ======================== -->
+  <div class="wrapper" id="home">
+
+    <div class="lamp" onclick="toggleLamp()">
+      <div class="lamp-head"></div>
+      <div class="lamp-body"></div>
+      <div class="lamp-base"></div>
+      <div class="string"></div>
+    </div>
+
+    <div class="card">
+      <img src="img/malik.png" alt="Malik">
+      <h3>Muhammad Malik Zidan</h3>
+      <p>Web Designer & Front-end Developer</p>
+    </div>
+
+  </div>
+
+  <!-- ========================
+       ABOUT SECTION
+  ======================== -->
+  <section class="about" id="about">
+    <div class="about-inner">
+
+      <!-- Kiri: teks -->
+      <div class="about-left fade-in-left">
+        <span class="about-eyebrow">Who I Am</span>
+        <h2 class="about-heading">Crafting digital<br><em>experiences</em></h2>
+        <div class="about-divider"></div>
+        <p class="about-body">
+          Saya Muhammad Malik Zidan. Saya fokus di Web Design dan Front end Development. Saya suka membangun tampilan yang bukan cuma enak dilihat, tapi juga terasa nyaman dan mudah dipakai.
+        </p>
+        <p class="about-body about-body--muted">
+          Buat saya, detail itu bukan hal kecil. Dari pilihan huruf sampai gerakan animasi, semuanya punya peran. Saya selalu berusaha membuat desain yang terasa sederhana dan alami, seolah semuanya berjalan begitu saja tanpa terasa dibuat buat.
+        </p>
+        <div class="about-skills">
+          <span class="about-skill">UI Design</span>
+          <span class="about-skill">Front-end Dev</span>
+          <span class="about-skill">Motion & Animation</span>
+          <span class="about-skill">Visual Identity</span>
+        </div>
+      </div>
+
+      <!-- Kanan: foto -->
+      <div class="about-right fade-in-right">
+        <div class="about-img-wrap">
+          <img src="img/BACKGROUND.png" alt="Malik Zidan">
+          <div class="about-img-glow"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================
+       PROJECTS SECTION
+  ======================== -->
+  <section class="projects" id="projects">
+
+    <div class="proj-orb proj-orb--1"></div>
+    <div class="proj-orb proj-orb--2"></div>
+
+    <div class="projects-split">
+
+      <!-- Kiri: Carousel -->
+      <div class="projects-left">
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="carouselTrack">
+
+            <a class="carousel-card" href="project1.html">
+              <div class="carousel-img-wrap">
+                <img src="img/project1.jpg" alt="Project One">
+                <div class="carousel-overlay">
+                  <span class="carousel-tag">Web Design</span>
+                  <h3 class="carousel-title">Project One</h3>
+                  <p class="carousel-desc">A modern landing page with smooth animations.</p>
+                </div>
+              </div>
+            </a>
+
+            <a class="carousel-card" href="project2.html">
+              <div class="carousel-img-wrap">
+                <img src="img/project2.jpg" alt="Project Two">
+                <div class="carousel-overlay">
+                  <span class="carousel-tag">UI/UX</span>
+                  <h3 class="carousel-title">Project Two</h3>
+                  <p class="carousel-desc">Dashboard design with interactive components.</p>
+                </div>
+              </div>
+            </a>
+
+            <a class="carousel-card" href="project3.html">
+              <div class="carousel-img-wrap">
+                <img src="img/project3.jpg" alt="Project Three">
+                <div class="carousel-overlay">
+                  <span class="carousel-tag">Front-end</span>
+                  <h3 class="carousel-title">Project Three</h3>
+                  <p class="carousel-desc">E-commerce interface with elegant product layout.</p>
+                </div>
+              </div>
+            </a>
+
+            <a class="carousel-card" href="project4.html">
+              <div class="carousel-img-wrap">
+                <img src="img/project4.jpg" alt="Project Four">
+                <div class="carousel-overlay">
+                  <span class="carousel-tag">Creative</span>
+                  <h3 class="carousel-title">Project Four</h3>
+                  <p class="carousel-desc">Portfolio concept with 3D visual effects.</p>
+                </div>
+              </div>
+            </a>
+
+            <a class="carousel-card" href="project5.html">
+              <div class="carousel-img-wrap">
+                <img src="img/project5.jpg" alt="Project Five">
+                <div class="carousel-overlay">
+                  <span class="carousel-tag">Branding</span>
+                  <h3 class="carousel-title">Project Five</h3>
+                  <p class="carousel-desc">Brand identity and visual system design.</p>
+                </div>
+              </div>
+            </a>
+
+          </div><!-- end carousel-track -->
+        </div><!-- end carousel-wrapper -->
+      </div><!-- end projects-left -->
+
+      <!-- Kanan: deskripsi -->
+      <div class="projects-right fade-in-right">
+        <span class="proj-eyebrow">Portfolio</span>
+        <h2 class="proj-heading">Selected<br><em>Works</em></h2>
+        <div class="proj-divider"></div>
+        <p class="proj-body">
+         Each project here means something to me. I like paying attention to the small details, the spacing, the motion, the tiny interactions most people don’t consciously notice but still feel.
+          You can hover around and explore. If something catches your attention, click it and see how I built it.
+        </p>
+        <p class="proj-body proj-body--muted">
+          Hover the cards to explore each work. Click to see the full story behind each project.
+        </p>
+        <div class="proj-stats">
+          <div class="proj-stat">
+            <span class="proj-stat__num">5+</span>
+            <span class="proj-stat__label">Projects</span>
+          </div>
+          <div class="proj-stat">
+            <span class="proj-stat__num">100%</span>
+            <span class="proj-stat__label">Passion</span>
+          </div>
+        </div>
+        <a href="#contact" class="proj-cta">Let's Work Together</a>
+      </div>
+
+    </div><!-- end projects-split -->
+  </section>
+
+  <!-- ========================
+       CONTACT SECTION
+  ======================== -->
+  <section class="contact" id="contact">
+    <h2>Contact Me!!</h2>
+    <p>Email: malik.zidan04@gmail.com</p>
+    <p>Phone: +62 817 168 742</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com/malikziee/" target="_blank">Instagram</a>
+      <a href="https://www.linkedin.com/in/muhammad-malik-zidan-585b7b2a0/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/malikzidan4" target="_blank">GitHub</a>
+      <a href="https://wa.me/62817168742" target="_blank">WhatsApp</a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
