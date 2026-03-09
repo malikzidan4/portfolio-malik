@@ -1,20 +1,7 @@
-/* ============================================================
-   MALIK PORTFOLIO — script.js
-   ============================================================ */
-
-/* ========================
-   1. LAMP TOGGLE
-======================== */
 function toggleLamp() {
   document.body.classList.toggle('on');
 }
 
-/* ========================
-   2. SMOOTH SCROLL
-   Custom easing: easeInOutQuart
-   Lebih halus dari scrollIntoView
-   bawaan browser yang kadang patah
-======================== */
 function smoothScrollTo(targetY, duration) {
   const startY = window.scrollY;
   const diff   = targetY - startY;
@@ -37,7 +24,6 @@ function smoothScrollTo(targetY, duration) {
   requestAnimationFrame(step);
 }
 
-/* Tangkap semua link navbar */
 document.querySelectorAll('.navbar a[href^="#"]').forEach(function (link) {
   link.addEventListener('click', function (e) {
     const targetId = this.getAttribute('href').substring(1);
@@ -45,25 +31,17 @@ document.querySelectorAll('.navbar a[href^="#"]').forEach(function (link) {
     if (!target) return;
     e.preventDefault();
 
-    /* Hitung posisi target dikurangi tinggi navbar
-       agar section tidak tertutup */
     const navbarH = document.querySelector('.navbar').offsetHeight || 0;
     const targetY = target.getBoundingClientRect().top + window.scrollY - navbarH;
 
-    smoothScrollTo(targetY, 900); /* 900ms — elegan */
+    smoothScrollTo(targetY, 900); 
   });
 });
 
-/* ========================
-   3. CAROUSEL INFINITE LOOP
-   Duplikasi card agar track
-   bisa loop tanpa patah
-======================== */
 (function () {
   const track = document.getElementById('carouselTrack');
   if (!track) return;
 
-  /* Clone semua card asli dan append */
   const originals = Array.from(track.children);
   originals.forEach(function (card) {
     const clone = card.cloneNode(true);
@@ -71,11 +49,7 @@ document.querySelectorAll('.navbar a[href^="#"]').forEach(function (link) {
     track.appendChild(clone);
   });
 
-  /* ========================
-     CENTER CARD DETECTION
-     Card terdekat dari tengah
-     viewport dapat class is-center
-  ======================== */
+ 
   function updateCenterCard() {
     const cards  = track.querySelectorAll('.carousel-card');
     const center = window.innerWidth / 2;
@@ -93,20 +67,13 @@ document.querySelectorAll('.navbar a[href^="#"]').forEach(function (link) {
     if (closest) closest.classList.add('is-center');
   }
 
-  /* Loop setiap frame */
   (function loop() {
     updateCenterCard();
     requestAnimationFrame(loop);
   })();
 })();
 
-/* ========================
-   4. FADE-IN ON SCROLL
-   IntersectionObserver untuk:
-   - .projects-right  (dari kanan)
-   - .about-left      (dari kiri)
-   - .about-right     (dari kanan, delay)
-======================== */
+
 (function () {
   const targets = document.querySelectorAll(
     '.projects-right, .about-left, .about-right'
